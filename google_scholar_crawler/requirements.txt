@@ -1,6 +1,1 @@
-# ProfilePages implements the navigation interface of this version's AuthorParser.
-scholarly==1.7.11
-# scholarly imports bibtexparser.bibdatabase, which was removed in v2.
-bibtexparser<2
-beautifulsoup4>=4.12,<5
 requests>=2.31,<3

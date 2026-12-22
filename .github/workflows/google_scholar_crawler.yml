@@ -11,6 +11,7 @@ permissions:
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -23,10 +24,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r google_scholar_crawler/requirements.txt
 
-      - name: Fetch Google Scholar citations
+      - name: Test Scholar data processing offline
+        run: python -m unittest discover google_scholar_crawler
+
+      - name: Fetch Google Scholar citations via SerpApi
         env:
           GOOGLE_SCHOLAR_ID: rvxqCZIAAAAJ
-          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         working-directory: google_scholar_crawler
         run: python main.py
 

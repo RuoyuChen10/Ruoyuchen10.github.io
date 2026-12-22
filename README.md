@@ -35,8 +35,8 @@ Some examples:
 1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
 1. Configure the google scholar citation crawler:
     1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set `GOOGLE_SCHOLAR_ID` in `.github/workflows/google_scholar_crawler.yaml` to that ID.
-    1. Google Scholar often blocks GitHub-hosted runners. If direct requests fail, add a `SCRAPER_API_KEY` repository secret under `Settings -> Secrets and variables -> Actions`.
+    1. Set `GOOGLE_SCHOLAR_ID` in `.github/workflows/google_scholar_crawler.yml` to that ID.
+    1. Add your [SerpApi key](https://serpapi.com/manage-api-key) as a repository secret named `SERPAPI_KEY` under `Settings -> Secrets and variables -> Actions`. The [Google Scholar Author API](https://serpapi.com/google-scholar-author-api) returns up to 100 papers per request. Keep the key out of the repository.
     1. Enable and run the `Google Scholar Citations` workflow. It generates `gs_data.json` and the Shields badge data in the `google-scholar-stats` branch, then refreshes them every three days.
 1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
 1. Modify the configuration of your homepage `_config.yml`:
