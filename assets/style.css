@@ -145,10 +145,11 @@ sup{font-size:.8em;line-height:0}
 .school h3,.distinction h3,.talk h3{margin-bottom:4px}
 .school time,.distinction time,.talk a{margin-left:auto}
 .talk a{flex:none}
-.service{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.service{display:grid;grid-template-columns:44fr 56fr;gap:38px}
+.service ul+h3{margin-top:24px}
 .service ul{list-style:disc outside;padding-left:1.15em;margin-top:15px;font-size:15px;line-height:1.5}
 .service li::marker{color:var(--faint)}
-.service li{margin-bottom:7px;padding-left:4px}
+.service li{margin-bottom:7px;padding-left:4px;text-wrap:pretty}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;gap:24px;align-items:center;font-size:14px;color:var(--sub);padding-block:30px}
 footer .wrap a:last-child{margin-left:auto;display:inline-flex;align-items:center;gap:6px}
