@@ -14,7 +14,7 @@ redirect_from:
   <meta name="description" content="Ruoyu Chen studies explainable AI, multimodal learning, and the reliability of AI agents. Publications, code, research experience and honors.">
   <link rel="canonical" href="https://ruoyuchen10.github.io/">
   <link rel="icon" href="assets/monogram-r.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v={{ site.github.build_revision | default: '2' }}">
   <script>try { if (localStorage.getItem("rc-appearance") === "dark") document.documentElement.dataset.theme="dark" } catch {}</script>
   <script defer src="assets/site.js?v={{ site.github.build_revision | default: '2' }}"></script>
 </head>
@@ -192,7 +192,16 @@ redirect_from:
       </section>
     </div>
   </main>
-  <footer><div class="wrap"><span>© 2026 Ruoyu Chen</span><a href="mailto:cryexplorer@gmail.com">cryexplorer@gmail.com</a><a href="#about-me">Back to top {% include home-icon.html name="ArrowUp" %}</a></div></footer>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Ruoyu Chen</span>
+      <a href="mailto:cryexplorer@gmail.com">cryexplorer@gmail.com</a>
+      <a href="#about-me">Back to top {% include home-icon.html name="ArrowUp" %}</a>
+    </div>
+    <div id="visitor-map" role="region" aria-label="Visitor map">
+      <script async id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=Y2NagieNgNXg_ziPoAzSAsoGGQJtYJW8ZeAbPRArk8Q&amp;cl=ffffff&amp;w=a"></script>
+    </div>
+  </footer>
   </div>
   <dialog id="viewer" aria-labelledby="caption"><div><button aria-label="Close figure" class="icon-btn">{% include home-icon.html name="X" %}</button><img alt=""><p id="caption"></p></div></dialog>
 </body>

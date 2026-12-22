@@ -151,7 +151,10 @@ sup{font-size:.8em;line-height:0}
 .service li{margin-bottom:7px;padding-left:4px}
 footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;gap:24px;align-items:center;font-size:14px;color:var(--sub);padding-block:30px}
-footer a:last-child{margin-left:auto;display:inline-flex;align-items:center;gap:6px}
+footer .wrap a:last-child{margin-left:auto;display:inline-flex;align-items:center;gap:6px}
+#visitor-map{width:min(100%,400px);margin-inline:auto}
+#visitor-map #mapmyvisitors-widget{max-width:100%;margin-bottom:30px;border-radius:6px;overflow:hidden}
+#visitor-map .mapmyvisitors-map{max-width:100%;height:auto!important;aspect-ratio:2.04;background-size:100% 100%}
 dialog{padding:0;border:0;width:fit-content;max-width:94vw;max-height:94dvh;background:var(--paper);color:var(--body);border-radius:16px;box-shadow:var(--shadow)}
 dialog::backdrop{background:#030f24bc}
 body:has(dialog[open]){overflow:hidden}
@@ -278,7 +281,7 @@ dialog p{max-width:78vw;margin:16px auto 0;padding:0 12px;text-align:center;font
   .service{grid-template-columns:1fr;gap:18px}
   .service ul{font-size:15px;margin-top:10px}
   footer .wrap{display:grid;grid-template-columns:auto auto;align-items:center;gap:4px;font-size:13px;padding-block:23px}
-  footer a:last-child{grid-area:1/2/3/3}
+  footer .wrap a:last-child{grid-area:1/2/3/3}
 }
 @media(max-width:555px){
   .contacts{gap:8px}
