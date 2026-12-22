@@ -1,5 +1,6 @@
-scholarly
+# ProfilePages implements the navigation interface of this version's AuthorParser.
+scholarly==1.7.11
 # scholarly imports bibtexparser.bibdatabase, which was removed in v2.
 bibtexparser<2
-# scholarly's ScraperAPI integration still expects httpx's pre-0.28 proxy API.
-httpx<0.28
+beautifulsoup4>=4.12,<5
+requests>=2.31,<3
