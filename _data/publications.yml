@@ -1,0 +1,283 @@
+# Display order within each tab follows this list. Mark equal contributors with †.
+
+- title: "Less is More: Efficient Black-Box Attribution via Minimal Interpretable Subset Selection"
+  type: "selected"
+  venue: "IEEE T-PAMI 2027"
+  authors: "Ruoyu Chen, Siyuan Liang, Jingzhi Li, Shiming Liu, Li Liu, Hua Zhang, and Xiaochun Cao"
+  image: "images/LIMA.jpg"
+  url: "https://ieeexplore.ieee.org/document/11753466/"
+  tags: ["XAI"]
+  tldr: "LiMA uses a two-way search to rank input regions by how much each contributes to a black-box model’s prediction."
+  info: "IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 49, no. 1, pp. 1357–1375, January 2027."
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11753466/"
+    arXiv: "https://arxiv.org/abs/2504.00470"
+    Code: "https://github.com/RuoyuChen10/LIMA"
+
+- title: "Where Not to Learn: Prior-Aligned Training with Subset-based Attribution Constraints"
+  type: "selected"
+  venue: "TMLR 2026"
+  authors: "Ruoyu Chen, Shangquan Sun, Xiaoqing Guo, Kangwei Liu, Sanyi Zhang, Zhangcheng Wang, Shiming Liu, Qunli Zhang, Hua Zhang, Wei Wang, and Xiaochun Cao"
+  image: "images/prior_alignment.png"
+  url: "https://openreview.net/forum?id=2katjvBbIC"
+  tags: ["XAI", "MLLM", "Agent"]
+  tldr: "We improve classification and GUI click accuracy by penalizing models when their strongest visual evidence falls outside the annotated target."
+  info: "Transactions on Machine Learning Research, 2026."
+  links:
+    Paper: "https://openreview.net/forum?id=2katjvBbIC"
+    arXiv: "https://arxiv.org/abs/2602.07008"
+    Project: "Attribution-Constraint/index.html"
+    Code: "https://github.com/RuoyuChen10/Attribution_Constraints"
+
+- title: "Where MLLMs Attend and What They Rely On: Explaining Autoregressive Token Generation"
+  type: "selected"
+  venue: "CVPR 2026"
+  authors: "Ruoyu Chen, Xiaoqing Guo, Kangwei Liu, Siyuan Liang, Shiming Liu, Qunli Zhang, Laiyuan Wang, Hua Zhang, and Xiaochun Cao"
+  image: "images/EAGLE.png"
+  url: "https://arxiv.org/abs/2509.22496"
+  tags: ["XAI", "MLLM"]
+  tldr: "EAGLE links generated tokens to image regions and measures how much each token depends on visual evidence versus language priors."
+  links:
+    arXiv: "https://arxiv.org/abs/2509.22496"
+    Project: "EAGLE/index.html"
+    Code: "https://github.com/RuoyuChen10/EAGLE"
+
+- title: "Generalized Semantic Contrastive Learning via Embedding Side Information for Few-Shot Object Detection"
+  type: "selected"
+  venue: "IEEE T-PAMI 2025"
+  authors: "Ruoyu Chen, Hua Zhang, Jingzhi Li, Li Liu, Zhen Huang, and Xiaochun Cao"
+  image: "images/CCL-FSOD.jpg"
+  url: "https://ieeexplore.ieee.org/document/10963743"
+  tags: ["XAI"]
+  tldr: "We use class similarities to guide contrastive learning and masking so detectors can distinguish related objects from just a few examples."
+  info: "IEEE Transactions on Pattern Analysis and Machine Intelligence · Impact factor 20.8"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/10963743"
+    arXiv: "https://arxiv.org/abs/2504.07060"
+    Code: "https://github.com/RuoyuChen10/CCL-FSOD"
+
+- title: "Interpreting Object-level Foundation Models via Visual Precision Search"
+  type: "selected"
+  venue: "CVPR 2025"
+  award: "Highlight"
+  authors: "Ruoyu Chen, Siyuan Liang, Jingzhi Li, Shiming Liu, Maosen Li, Zheng Huang, Hua Zhang, and Xiaochun Cao"
+  image: "images/VPS.jpg"
+  url: "https://arxiv.org/abs/2411.16198"
+  tags: ["XAI"]
+  tldr: "VPS reveals which image regions drive a bounding box prediction by testing what happens when those regions are isolated or removed."
+  info: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2025) · Highlight (387 of 13,008 submissions)"
+  links:
+    Paper: "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Interpreting_Object-level_Foundation_Models_via_Visual_Precision_Search_CVPR_2025_paper.pdf"
+    arXiv: "https://arxiv.org/abs/2411.16198"
+    Code: "https://github.com/RuoyuChen10/VPS"
+    Slides: "https://cvpr.thecvf.com/media/cvpr-2025/Slides/34644.pdf"
+    Poster: "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202025/34644.png?t=1748853080.0173087"
+    CVPR 25 Page: "https://cvpr.thecvf.com/virtual/2025/poster/34644"
+    知乎: "https://zhuanlan.zhihu.com/p/1911811661062452785"
+
+- title: "Less is More: Fewer Interpretable Region via Submodular Subset Selection"
+  type: "selected"
+  venue: "ICLR 2024"
+  award: "Oral"
+  authors: "Ruoyu Chen, Hua Zhang, Siyuan Liang, Jingzhi Li, and Xiaochun Cao"
+  image: "images/SMDL-Attribution.jpg"
+  url: "https://openreview.net/forum?id=jKTUlxo5zy"
+  tags: ["XAI"]
+  tldr: "We use submodular optimization to find a few small image regions that explain both correct predictions and classification errors."
+  info: "International Conference on Learning Representations (ICLR 2024) · Oral (85 of 7,262 submissions)"
+  links:
+    Paper: "https://openreview.net/pdf?id=jKTUlxo5zy"
+    Code: "https://github.com/RuoyuChen10/SMDL-Attribution"
+    Slides: "https://iclr.cc/media/iclr-2024/Slides/19733.pdf"
+    Poster: "slide/2053-poster.png"
+
+- title: "Sim2Word: Explaining Similarity with Representative Attribute Words via Counterfactual Explanations"
+  type: "selected"
+  venue: "ACM TOMM 2023"
+  authors: "Ruoyu Chen, Jingzhi Li, Hua Zhang, Changchong Sheng, Li Liu, and Xiaochun Cao"
+  image: "images/sim2word.png"
+  url: "https://dl.acm.org/doi/abs/10.1145/3563039"
+  tags: ["XAI"]
+  tldr: "Sim2Word explains why a model finds two faces similar by naming the features that most affect its score when masked."
+  info: "ACM Transactions on Multimedia Computing, Communications, and Applications · Impact factor 5.1"
+  links:
+    Paper: "https://dl.acm.org/doi/abs/10.1145/3563039"
+    Code: "https://github.com/RuoyuChen10/Sim2Word"
+    Poster: "slide/Sim2Word_TOMMCAP2022.pdf"
+
+- title: "Online Estimating Weight of White Pekin Duck Carcass by Computer Vision"
+  type: "selected"
+  venue: "Poultry Science 2023"
+  authors: "Ruoyu Chen, Yuliang Zhao, Yongliang Yang, Shuyu Wang, Lianjiang Li, Xiaopeng Sha, Lianqing Liu, Guanglie Zhang and Wen Jung Li"
+  image: "images/duck.gif"
+  url: "https://doi.org/10.1016/j.psj.2022.102348"
+  tldr: "A single camera and a neural network estimate duck carcass weight on a production line with 2.15% mean relative error in testing."
+  info: "Poultry Science · Impact factor 4.4"
+  links:
+    Paper: "https://doi.org/10.1016/j.psj.2022.102348"
+    Project: "Image-Weighing/index.html"
+    Code: "https://github.com/RuoyuChen10/Image_weighing"
+    Poster: "slide/Image_Weighing_PoultrySci.2022.pdf"
+
+- title: "Which Predictions Suffice for a World-Model Planner's Decision? Certifying Reward and Value Evidence by Re-Planning"
+  type: "collaboration"
+  venue: "ICLR 2027"
+  authors: "Siyuan Liang, Qixin Zhang, Xiujin Liu, Ruoyu Chen, András Balogh, and Dacheng Tao"
+  image: "images/FutureCert.png"
+  url: "https://openreview.net/forum?id=bFpC2Q9vIb"
+  tags: ["XAI", "World Models"]
+  tldr: "FutureCert reruns a planner to find the smallest set of reward and value predictions that preserves its decision."
+  links:
+    Paper: "https://openreview.net/forum?id=bFpC2Q9vIb"
+
+- title: "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents"
+  type: "collaboration"
+  venue: "Preprint 2026"
+  authors: "Bin Zeng†, Ruoyu Chen†, Xianghao Jiao, Wei Wang, Shangquan Sun, Sanyi Zhang, Shiming Liu, Qunli Zhang, Zhanjie Song, and Xiaochun Cao"
+  image: "images/WrongClick.png"
+  url: "https://arxiv.org/abs/2612.06972"
+  tags: ["GUI Agents", "Reliability"]
+  tldr: "We flag likely misclicks before a GUI agent acts by measuring uncertainty in its reasoning and coordinates and how closely the two align."
+  links:
+    arXiv: "https://arxiv.org/abs/2612.06972"
+    Code: "https://github.com/B-Zeng2022/GUI-Failure-Monitoring"
+
+- title: "VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement"
+  type: "collaboration"
+  venue: "Preprint 2026"
+  authors: "Shangquan Sun, Wenjun Luo, Yuanzhi Wang, Ruiqi Li, Ruoyu Chen, Jiachen Liu, and Shijian Lu"
+  image: "images/VerdictAD.png"
+  url: "https://arxiv.org/abs/2611.02654"
+  tags: ["Anomaly Detection", "Few-Shot Learning"]
+  tldr: "VerdictAD compares whole images and individual regions with a few normal examples to detect and locate defects without additional training."
+  links:
+    arXiv: "https://arxiv.org/abs/2611.02654"
+    Code: "https://github.com/sgstq0811/VerdictAD-Jev-AD"
+
+- title: "CaptchaAgent: Verifiable Visual Reasoning for CAPTCHA Solving"
+  type: "collaboration"
+  venue: "Preprint 2026"
+  authors: "Shangquan Sun, Ruoyu Chen, Zhirui Liu, Xiang Liu, Chenghao Qian, Wenqi Ren, and Xiaochun Cao"
+  image: "images/CaptchaAgent.png"
+  url: "https://arxiv.org/abs/2610.12866"
+  tags: ["Visual Reasoning", "Agent"]
+  tldr: "CaptchaAgent makes visual reasoning easier to inspect and reveals how counting, geometry, and action order affect an agent’s reliability on CAPTCHA tasks."
+  links:
+    arXiv: "https://arxiv.org/abs/2610.12866"
+
+- title: "Consistent Evidence, Robust Recognition: Faithful Attribution Regularization under Geometric Transformations"
+  type: "collaboration"
+  venue: "Preprint 2026"
+  authors: "Xianghao Jiao†, Ruoyu Chen†, Wei Wang, Jiazi Hu, Jiawei Liang, Shangquan Sun, Shiming Liu, Qunli Zhang, and Xiaochun Cao"
+  image: "images/FAR.png"
+  url: "https://arxiv.org/abs/2607.23835"
+  tags: ["XAI", "Robustness"]
+  tldr: "We train classifiers to rely on the same visual evidence after flips and rotations by aligning how they rank corresponding image regions."
+  links:
+    arXiv: "https://arxiv.org/abs/2607.23835"
+
+- title: "Can Attribution Predict Planning Errors? From Multi-View Attribution to Error Indicators in Trajectory Planners"
+  type: "collaboration"
+  venue: "Preprint 2026"
+  authors: "Le Yang, Ruoyu Chen, Haijun Liu, Jiawei Liang, Wenshuo Chen, Sijie Mai, Shangquan Sun, and Xiaochun Cao"
+  project_leader: true
+  image: "images/Planning.png"
+  url: "https://arxiv.org/abs/2605.06264"
+  tags: ["XAI"]
+  tldr: "We flag planning errors and collision risks by measuring how a driving model distributes its reliance on visual evidence across six cameras."
+  links:
+    arXiv: "https://arxiv.org/abs/2605.06264"
+
+- title: "PhaseWin Search Framework Enable Efficient Object-Level Interpretation"
+  type: "collaboration"
+  venue: "CVPR 2026"
+  authors: "Zihan Gu, Ruoyu Chen, Junchi Zhang, Yue Hu, Hua Zhang, and Xiaochun Cao"
+  image: "images/PhaseWin.png"
+  url: "https://arxiv.org/abs/2511.10914"
+  tags: ["Efficient XAI"]
+  tldr: "PhaseWin narrows the search for influential image regions in stages, retaining over 95% of greedy search’s attribution faithfulness at one-fifth the cost."
+  links:
+    arXiv: "https://arxiv.org/abs/2511.10914"
+    Project: "https://qihuai27.github.io/phasewin/"
+    Code: "https://github.com/Qihuai27/phasewin-search"
+
+- title: "Disentangle to Fuse: Towards Content Preservation and Cross-Modality Consistency for Multi-Modality Image Fusion"
+  type: "collaboration"
+  venue: "IEEE T-IP 2026"
+  authors: "Xinran Qin, Yuning Cui, Shangquan Sun, Ruoyu Chen, Wenqi Ren, Alois Knoll, and Xiaochun Cao"
+  image: "images/C2MFuse.png"
+  url: "https://ieeexplore.ieee.org/document/11369865"
+  tldr: "C2MFuse separates scene content from sensor-specific appearance to combine details from different sensors while preserving the scene’s structure."
+  info: "IEEE Transactions on Image Processing · Impact factor 13.7"
+  links:
+    Paper: "https://ieeexplore.ieee.org/document/11369865"
+
+- title: "Deconstructing Positional Information: From Attention Logits to Training Biases"
+  type: "collaboration"
+  venue: "ICLR 2026"
+  authors: "Zihan Gu, Ruoyu Chen, Han Zhang, Hua Zhang, Yue Hu"
+  image: "images/Position_encoder.jpg"
+  url: "https://arxiv.org/abs/2505.13027"
+  tldr: "We show how rotary embeddings connect token position with meaning and why positional information can concentrate in a single attention head."
+  links:
+    Paper: "https://openreview.net/forum?id=D0u0glT060"
+    arXiv: "https://arxiv.org/abs/2505.13027"
+    Project: "https://qihuai27.github.io/deposit/"
+    Code: "https://github.com/Qihuai27/Deposit-Pattern-Research"
+
+- title: "FaceInsight: A Multimodal Large Language Model for Face Perception"
+  type: "collaboration"
+  venue: "ACM MM 2025"
+  authors: "Jingzhi Li, Changjiang Luo, Ruoyu Chen, Hua Zhang, Wenqi Ren, Jianhou Gan, and Xiaochun Cao"
+  image: "images/faceinsight.jpg"
+  url: "https://dl.acm.org/doi/10.1145/3746027.3755634"
+  tags: ["MLLM"]
+  tldr: "FaceInsight combines facial segmentation maps with descriptions of facial features to answer detailed questions about faces."
+  links:
+    Paper: "https://dl.acm.org/doi/10.1145/3746027.3755634"
+    arXiv: "https://arxiv.org/abs/2504.15624"
+
+- title: "Did Models Learn Sufficiently? Attribution-Guided Training via Subset-Selected Counterfactual Augmentation"
+  type: "collaboration"
+  venue: "Preprint 2025"
+  authors: "Yannan Chen†, Ruoyu Chen†, Wei Wang, Bin Zeng, Jinke Li, Shiming Liu, Qunli Zhang, Yaowei Wang, and Xiaochun Cao"
+  image: "images/SSCA.png"
+  url: "https://arxiv.org/abs/2511.12100"
+  tags: ["XAI"]
+  tldr: "SS-CA masks a classifier’s strongest visual cues during training so it learns to recognize objects from the remaining evidence."
+  links:
+    arXiv: "https://arxiv.org/abs/2511.12100"
+
+- title: "Beyond Progress Measures: Theoretical Insights into the Mechanism of Grokking"
+  type: "collaboration"
+  venue: "Preprint 2025"
+  authors: "Zihan Gu†, Ruoyu Chen†, Hua Zhang, Yue Hu, and Xiaochun Cao"
+  image: "images/grokking.jpg"
+  url: "https://arxiv.org/abs/2504.03162"
+  tldr: "On arithmetic tasks, we show how token embedding uniformity and the training data distribution jointly determine when memorization gives way to generalization."
+  links:
+    arXiv: "https://arxiv.org/abs/2504.03162"
+    Code: "https://github.com/Qihuai27/Grokking-Insight"
+
+- title: "Object Detectors in the Open Environment: Challenges, Solutions, and Outlook"
+  type: "collaboration"
+  venue: "Preprint 2024"
+  authors: "Siyuan Liang, Wei Wang†, Ruoyu Chen†, Aishan Liu, Boxi Wu, Ee-Chien Chang, Xiaochun Cao, and Dacheng Tao"
+  image: "images/survey_object_detection_in_open_env.jpg"
+  url: "https://arxiv.org/abs/2403.16271"
+  tldr: "We compare how object detectors handle changes in domain, unfamiliar categories, adversarial inputs, and the arrival of new classes over time."
+  links:
+    arXiv: "https://arxiv.org/abs/2403.16271"
+    Project: "https://github.com/LiangSiyuan21/OEOD_Survey"
+
+- title: "Identity-Preserving Face Anonymization via Adaptively Facial Attributes Obfuscation"
+  type: "collaboration"
+  venue: "ACM MM 2021"
+  award: "Oral"
+  authors: "Jingzhi Li, Lutong Han, Ruoyu Chen, Hua Zhang, Bing Han, Lili Wang, and Xiaochun Cao"
+  image: "images/facial-attributes-obfuscation.jpg"
+  url: "https://dl.acm.org/doi/abs/10.1145/3474085.3475367"
+  tldr: "We disguise faces while preserving machine recognition by changing the facial attributes that matter least to the recognition model."
+  links:
+    Paper: "https://dl.acm.org/doi/abs/10.1145/3474085.3475367"
+    Code: "https://github.com/RuoyuChen10/Facial_Attributes_Obfuscation"

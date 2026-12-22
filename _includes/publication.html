@@ -1,0 +1,41 @@
+{%- assign paper = include.paper -%}
+{%- assign key = paper.image | split: '/' | last | split: '.' | first -%}
+{%- capture author -%}
+  <strong>Ruoyu Chen{%- if paper.authors contains 'Ruoyu Chen†' -%}†{%- endif -%}
+    {%- if paper.project_leader -%}<sup class="leader" role="img" aria-label="Project Leader" title="Project Leader">♠︎</sup>{%- endif -%}
+  </strong>
+{%- endcapture -%}
+{%- assign equal = '<sup class="equal" title="Equal contribution">†</sup>' -%}
+<article class="paper" data-kind="{{ paper.type }}" data-key="{{ key }}"{% unless paper.type == "selected" %} hidden{% endunless %}>
+  <a class="thumb" href="{{ paper.image | escape }}" aria-label="Enlarge figure for {{ paper.title | escape }}">
+    <img src="{{ paper.image | escape }}" alt="" loading="lazy"><span>{% include home-icon.html name="Maximize2" %}</span>
+  </a>
+  <div class="paper-main">
+    <div class="meta">
+      <span class="venue">{{ paper.venue | escape }}</span>
+      {%- if paper.award %}<span class="award">{{ paper.award | escape }}</span>{% endif -%}
+      {%- for tag in paper.tags %}<span class="tag">{{ tag | escape }}</span>{% endfor -%}
+    </div>
+    <h3><a target="_blank" rel="noopener" href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+    <p class="authors">{{ paper.authors | escape | replace: "Ruoyu Chen†", "Ruoyu Chen" | replace: "Ruoyu Chen", author | replace: "†", equal }}</p>
+    <div class="resources">
+      {%- for link in paper.links -%}
+        {%- assign label = link[0] -%}
+        {%- case label -%}
+          {%- when "Code", "Classification code", "GUI code" -%}{% assign icon = "Github" %}
+          {%- when "Project" -%}{% assign icon = "Globe" %}
+          {%- when "Slides" -%}{% assign icon = "Presentation" %}
+          {%- when "Poster" -%}{% assign icon = "Image" %}
+          {%- when "Paper", "arXiv" -%}{% assign icon = "FileText" %}
+          {%- else -%}{% assign icon = "ArrowUpRight" %}
+        {%- endcase -%}
+        <a target="_blank" rel="noopener" href="{{ link[1] | escape }}">{% include home-icon.html name=icon %}{{ label | escape }}</a>
+      {%- endfor -%}
+      <button aria-expanded="false" aria-controls="more-{{ include.index }}" class="more-paper">Details {% include home-icon.html name="ChevronDown" %}</button>
+    </div>
+    <div hidden id="more-{{ include.index }}" class="extra">
+      <p class="tldr"><strong>TL;DR</strong> {{ paper.tldr | escape }}</p>
+      {% if paper.info %}<p class="publication-note">{{ paper.info | escape }}</p>{% endif %}
+    </div>
+  </div>
+</article>
