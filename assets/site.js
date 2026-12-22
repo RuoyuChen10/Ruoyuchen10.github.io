@@ -5,16 +5,28 @@
 
   const theme = $('.theme')
   const root = document.documentElement
-  // Keep the bundled snapshot for local previews and when Shields is unavailable.
-  const badge = $('.citation img')
-  const localPreview = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)
-  if (badge && !localPreview) {
+  async function refreshCitations(badge) {
+    const response = await fetch(badge.dataset.stats)
+    if (!response.ok) return
+    const { scholar_id, citedby, updated } = await response.json()
+    const profile = new URL(badge.closest('a').href).searchParams.get('user')
+    if (scholar_id !== profile || !Number.isSafeInteger(citedby) || citedby < 0) return
+    // The crawler writes datetime.now() in UTC on GitHub Actions.
+    const timestamp = Date.parse(String(updated).replace(' ', 'T').split('.')[0] + 'Z')
+    if (!(timestamp > Date.parse(badge.dataset.asOf))) return
+    const label = `Google Scholar Citations: ${citedby}`
+    if (label === badge.alt) return
     const live = new Image()
-    live.onload = () => {
-      badge.src = live.src
-      badge.alt = 'Google Scholar Citations'
-    }
-    live.src = badge.dataset.live
+    live.src = `https://img.shields.io/badge/Google%20Scholar%20Citations-${citedby}-4285F4?labelColor=555&logo=googlescholar&logoColor=white`
+    await live.decode()
+    badge.src = live.src
+    badge.alt = label
+  }
+  const badge = $('.citation img[data-stats]')
+  if (badge && location.protocol !== 'file:') {
+    refreshCitations(badge).catch(() => {
+      // Keep the verified snapshot if the stats branch or Shields is unavailable.
+    })
   }
   theme.setAttribute('aria-pressed', root.dataset.theme === 'dark')
   theme.addEventListener('click', () => {

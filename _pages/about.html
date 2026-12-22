@@ -16,7 +16,7 @@ redirect_from:
   <link rel="icon" href="assets/monogram-r.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script>try { if (localStorage.getItem("rc-appearance") === "dark") document.documentElement.dataset.theme="dark" } catch {}</script>
-  <script defer src="assets/site.js"></script>
+  <script defer src="assets/site.js?v={{ site.github.build_revision | default: '2' }}"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -117,7 +117,9 @@ redirect_from:
         <div class="all-papers" id="scholar">
           <a class="text-link" href="https://scholar.google.com/citations?user=rvxqCZIAAAAJ&amp;hl">View all publications on Google Scholar {% include home-icon.html name="ArrowUpRight" %}</a>
           <a class="citation" href="https://scholar.google.com/citations?user=rvxqCZIAAAAJ&amp;hl">
-            <img src="assets/badges/scholar.svg" height="20" alt="Google Scholar Citations: 419" data-live="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/RuoyuChen10/Ruoyuchen10.github.io/google-scholar-stats/gs_data_shieldsio.json&amp;label=Google%20Scholar%20Citations&amp;labelColor=555&amp;color=4285F4&amp;logo=googlescholar&amp;logoColor=white">
+            <img src="assets/badges/scholar.svg" height="20" alt="Google Scholar Citations: 419"
+                 data-as-of="2026-12-22T16:40:48Z"
+                 data-stats="https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json">
           </a>
         </div>
       </section>
