@@ -81,9 +81,9 @@ h1{grid-area:title;font-size:clamp(30px,2.9vw,34px);margin:0 0 11px -.03em}
 .lower{padding-block:31px 39px}
 .lower section+section{margin-top:38px}
 .lower .news+.publications,.lower .publications+.experience{margin-top:27px}
-.appointment h3 a{color:inherit}
-.appointment h3 a:hover{color:var(--link)}
-.appointment a:hover{text-decoration:underline;text-underline-offset:3px}
+.school h3 a{color:inherit}
+.school h3 a:hover{color:var(--link)}
+.school a:hover{text-decoration:underline;text-underline-offset:3px}
 .appointment .position{color:var(--body);font-weight:510}
 .hgroup{display:flex;gap:18px;align-items:center;min-height:34px;margin-bottom:16px}
 h2{font-size:26px;letter-spacing:-.028em;font-weight:675}
