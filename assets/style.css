@@ -72,9 +72,8 @@ h1{grid-area:title;font-size:clamp(30px,2.9vw,34px);margin:0 0 11px -.03em}
 [aria-expanded=true] .ChevronDown,details[open] .ChevronDown{transform:rotate(180deg)}
 .popup{position:absolute;z-index:5;top:calc(100% + 8px);right:0;width:188px;background:var(--surface);color:var(--ink);padding:5px;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:10px;overflow-y:auto;max-height:var(--available,none);overscroll-behavior:contain}
 .profiles[data-above] .popup{top:auto;bottom:calc(100% + 8px)}
-.popup a,.popup span{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;font-size:15px;color:var(--body);border-radius:6px}
+.popup a{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;font-size:15px;color:var(--body);border-radius:6px}
 .popup a:hover{color:var(--link);background:var(--blue-tint)}
-.popup span{border-radius:0;border-top:1px solid var(--line);color:var(--sub);font-size:14px;justify-content:flex-start;gap:7px;margin-top:4px;padding-top:10px}
 .invitation{background:var(--blue-tint);border-radius:8px;border-left:4px solid var(--point);display:flex;align-items:center;gap:12px;margin-top:22px;padding:12px 16px;line-height:1.5;font-size:16px}
 .invitation .ico{color:var(--point);width:17px;height:17px}
 .invitation a{text-decoration:underline;text-underline-offset:3px;font-weight:650;white-space:nowrap}
